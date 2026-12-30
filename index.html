@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ателье ГАЯ — ремонт и пошив одежды на Трифоновской, 56</title>
+    <style>
+        :root {
+            --bg-main: #F5F6F8;
+            --bg-card: #FFFFFF;
+            --text-primary: #1F2024;
+            --text-secondary: #6C707A;
+            --yandex-yellow: #FFCC00;
+            --yandex-green: #24B23E;
+            --border-color: #E6E8EC;
+            --radius-lg: 20px;
+            --radius-md: 14px;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg-main);
+            color: var(--text-primary);
+            line-height: 1.5;
+        }
+        .container { max-width: 820px; margin: 0 auto; padding: 16px; }
+        header {
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            padding: 16px 20px;
+            margin-bottom: 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            box-shadow: var(--shadow);
+        }
+        .logo-badge {
+            background: var(--yandex-yellow);
+            color: #000;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 10px;
+            font-size: 16px;
+        }
+        .header-phone {
+            text-decoration: none;
+            color: var(--text-primary);
+            font-weight: 600;
+            background: var(--bg-main);
+            padding: 8px 14px;
+            border-radius: 12px;
+        }
+        .card {
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            margin-bottom: 16px;
+            box-shadow: var(--shadow);
+        }
+        .rating-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #F0FDF4;
+            border: 1px solid #BBF7D0;
+            padding: 6px 12px;
+            border-radius: 99px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #166534;
+            margin-bottom: 14px;
+            text-decoration: none;
+        }
+        .rating-star {
+            background: var(--yandex-green);
+            color: #fff;
+            padding: 2px 6px;
+            border-radius: 6px;
+        }
+        h1 { font-size: 26px; line-height: 1.2; margin-bottom: 12px; }
+        h2 { font-size: 20px; margin-bottom: 16px; }
+        .desc { color: var(--text-secondary); margin-bottom: 18px; }
+        .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+        .tag { background: var(--bg-main); padding: 6px 12px; border-radius: 8px; font-size: 13px; font-weight: 500; }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 20px;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            text-decoration: none;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        .btn-yellow { background: var(--yandex-yellow); color: #000; }
+        .btn-gray { background: var(--bg-main); color: var(--text-primary); }
+        .msg-box { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border-color); }
+        .msg-title { font-size: 13px; color: var(--text-secondary); margin-bottom: 10px; }
+        .btn-msg {
+            display: inline-block;
+            padding: 10px 16px;
+            border-radius: 10px;
+            color: #fff;
+            font-weight: 600;
+            font-size: 14px;
+            text-decoration: none;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        .wa { background: #25D366; }
+        .tg { background: #2AABEE; }
+        .vb { background: #7360F2; }
+        .service {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .service:last-child { border-bottom: none; }
+        .service-name { font-weight: 600; margin-bottom: 4px; }
+        .service-desc { font-size: 14px; color: var(--text-secondary); }
+        .price {
+            font-weight: 700;
+            background: var(--bg-main);
+            padding: 6px 12px;
+            border-radius: 8px;
+            white-space: nowrap;
+            height: fit-content;
+        }
+        .review { background: var(--bg-main); padding: 14px; border-radius: var(--radius-md); margin-bottom: 10px; }
+        .review-head { display: flex; justify-content: space-between; font-weight: 600; font-size: 14px; margin-bottom: 6px; }
+        .stars { color: #F59E0B; }
+        .info-box { background: var(--bg-main); padding: 16px; border-radius: var(--radius-md); margin-bottom: 12px; }
+        .badge-eda { background: #1F2024; color: #FFCC00; padding: 2px 7px; border-radius: 5px; font-weight: 700; font-size: 12px; }
+        .map { width: 100%; height: 280px; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--border-color); }
+        footer { text-align: center; font-size: 13px; color: var(--text-secondary); padding: 16px 0; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <div><span class="logo-badge">Ателье ГАЯ</span></div>
+        <a href="tel:+79939117742" class="header-phone">📞 +7 (993) 911-77-42</a>
+    </header>
+
+    <div class="card">
+        <a href="https://yandex.ru" target="_blank" class="rating-pill">
+            <span class="rating-star">5.0 ★</span>
+            <span>81 оценка на Яндекс Картах</span>
+        </a>
+        <h1>Ремонт и подгонка одежды любой сложности за 1 час</h1>
+        <p class="desc">Бережно восстанавливаем любимые вещи, меняем молнии, укорачиваем джинсы с сохранением фабричного шва и работаем с мехом. 3 минуты от м. Рижская.</p>
+        <div class="tags">
+            <span class="tag">⚡ Срочный ремонт день в день</span>
+            <span class="tag">👖 Сохранение фабричного края</span>
+            <span class="tag">🧥 Меховое ателье</span>
+            <span class="tag">✨ Химчистка</span>
+        </div>
+        <a href="tel:+79939117742" class="btn btn-yellow">Позвонить: +7 (993) 911-77-42</a>
+        <a href="#contacts" class="btn btn-gray">Как найти вход (надпись EDA)</a>
+
+        <div class="msg-box">
+            <div class="msg-title">📸 Пришлите фото вещи в мессенджер (+7 927 771-77-42) для быстрой оценки стоимости:</div>
+            <a href="https://wa.me" target="_blank" class="btn-msg wa">WhatsApp</a>
+            <a href="https://t.me" target="_blank" class="btn-msg tg">Telegram</a>
+            <a href="viber://chat?number=%2B79277717742" class="btn-msg vb">Viber</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Популярные услуги и цены</h2>
+        <div class="service">
+            <div>
+                <div class="service-name">Укорачивание джинсов с сохранением фабричного шва</div>
+                <div class="service-desc">Перенесём заводской край с фирменной строчкой и потёртостями на нужную длину.</div>
+            </div>
+            <div class="price">1 300 ₽</div>
+        </div>
+        <div class="service">
+            <div>
+                <div class="service-name">Замена молнии на куртке</div>
+                <div class="service-desc">Подберём надёжную молнию в цвет ткани и аккуратно вошьём в оригинальную строчку.</div>
+            </div>
+            <div class="price">3 500 ₽</div>
+        </div>
+        <div class="service">
+            <div>
+                <div class="service-name">Замена молнии на брюках</div>
+                <div class="service-desc">Быстрая и незаметная замена молнии на любых видах брюк и джинсов.</div>
+            </div>
+            <div class="price">1 200 ₽</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Отзывы с Яндекс Карт</h2>
+        <div class="review">
+            <div class="review-head"><span>Аня Павлова</span><span class="stars">★★★★★</span></div>
+            <p style="font-size:14px;">«Искала через Яндекс Карты ателье, выбрала это и не ошиблась: Гаяне прекрасно сделала мне брюки в очень комфортные сроки!»</p>
+        </div>
+        <div class="review">
+            <div class="review-head"><span>Anastasiya T.</span><span class="stars">★★★★★</span></div>
+            <p style="font-size:14px;">«Быстро и качественно выполнили замену молнии. Сделали за час и отдали день в день. Спасибо большое мастерице!»</p>
+        </div>
+        <div class="review">
+            <div class="review-head"><span>Ирина</span><span class="stars">★★★★★</span></div>
+            <p style="font-size:14px;">«Хочу поблагодарить мастера Гаю, которая спасла моё платье! Заменила молнию очень быстро, качественно и аккуратно.»</p>
+        </div>
+        <a href="https://yandex.ru" target="_blank" style="font-size:14px; font-weight:600; color:#0055FF; text-decoration:none;">Все 72 отзыва на Яндекс Картах →</a>
+    </div>
+
+    <div class="card" id="contacts">
+        <h2>Контакты и как добраться</h2>
+        <div class="info-box">
+            <strong>Адрес:</strong> Москва, Трифоновская ул., 56 (3 мин. пешком от м. Рижская)<br>
+            <strong>Ориентир:</strong> Вход с улицы, над входом есть надпись <span class="badge-eda">EDA</span>
+        </div>
+        <div class="info-box">
+            <strong>График работы:</strong> Пн–Ср, Пт–Вс: 11:00–20:00 (Чт — выходной)<br>
+            <strong>Звонки:</strong> +7 (993) 911-77-42 · <strong>Мессенджеры:</strong> +7 (927) 771-77-42
+        </div>
+        <div class="map">
